@@ -7,7 +7,7 @@
 ###
 
 <h5 align="left"> TryHackMe: https://tryhackme.com/p/CRYPTED </h5>
-  
+<h5 align="left"> WriteUps: https://crypted.gitbook.io/crypted-docs </h5>
 ###
 
 <h5 align="left">- FROM ALGERIA 🇩🇿
